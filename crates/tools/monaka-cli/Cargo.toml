@@ -15,7 +15,7 @@ path = "src/main.rs"
 clap = { version = "4", features = ["derive"] }
 
 # WASM manipulation
-wasm-encoder = "0.263"
+wasm-encoder = "0.264"
 wasmparser = "0.264"
 
 # WASM composition (wac plug API)
