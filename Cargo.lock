@@ -2276,7 +2276,7 @@ dependencies = [
  "tempfile",
  "wac-graph",
  "walkdir",
- "wasm-encoder 0.263.0",
+ "wasm-encoder 0.264.0",
  "wasmparser 0.264.0",
 ]
 
