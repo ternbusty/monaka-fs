@@ -32,7 +32,7 @@ fs-core = { path = "../../core/fs-core", features = ["serde", "std"] }
 anyhow = "1"
 
 # File walking
-walkdir = "2"
+walkdir = "3"
 
 # Temp files for compose
 tempfile = "3"
